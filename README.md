@@ -109,10 +109,6 @@ Academic enterprise management system written in C.
   <img src="https://streak-stats.demolab.com/?user=PedroRocha111&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </div>
 
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=PedroRocha111&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph" />
-
 ### 🐍 Contributions
 
 <picture>
