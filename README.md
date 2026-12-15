@@ -1,12 +1,14 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1120,45:1e3a8a,100:0ea5e9&height=200&section=header&text=Pedro%20Rocha&fontSize=60&fontColor=ffffff&fontAlignY=42&desc=Software%20Engineering%20Student%20%C2%B7%20Full-Stack%20Developer&descSize=18&descAlignY=66&descColor=dbeafe" width="100%" alt="Pedro Rocha" />
+<img src="assets/header.svg" width="100%" alt="Pedro Rocha · Software Engineering Student · Full-Stack Developer" />
 
 <div align="center">
 
-<a href="mailto:rochapa005@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/pedro-rocha005"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://www.instagram.com/_pedrorocha_5"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="mailto:rochapa005@gmail.com"><img src="https://img.shields.io/badge/Email-rochapa005-4ade80?style=for-the-badge&labelColor=0b1f14&color=14532d&logo=gmail&logoColor=4ade80" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/pedro-rocha005"><img src="https://img.shields.io/badge/LinkedIn-pedro--rocha005-4ade80?style=for-the-badge&labelColor=0b1f14&color=14532d&logo=linkedin&logoColor=4ade80" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/_pedrorocha_5"><img src="https://img.shields.io/badge/Instagram-__pedrorocha__5-4ade80?style=for-the-badge&labelColor=0b1f14&color=14532d&logo=instagram&logoColor=4ade80" alt="Instagram" /></a>
 
 </div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## About me
 
@@ -18,27 +20,29 @@ Right now I'm building **[Stock Builder](https://github.com/PedroRocha111/app-st
 <tr>
 <td width="33%" valign="top">
 
-**What I do**
+<img src="https://img.shields.io/badge/01-What_I_do-22c55e?style=flat-square&labelColor=0b1f14" alt="What I do" />
 
 Full-stack web apps with Next.js, React and TypeScript, backed by Postgres and Supabase.
 
 </td>
 <td width="33%" valign="top">
 
-**What I'm exploring**
+<img src="https://img.shields.io/badge/02-What_I'm_exploring-22c55e?style=flat-square&labelColor=0b1f14" alt="What I'm exploring" />
 
 Artificial intelligence and computer vision, from training models to shipping them in real apps.
 
 </td>
 <td width="34%" valign="top">
 
-**What I'm looking for**
+<img src="https://img.shields.io/badge/03-What_I'm_looking_for-22c55e?style=flat-square&labelColor=0b1f14" alt="What I'm looking for" />
 
 An internship or junior role where I can learn fast and ship things that matter.
 
 </td>
 </tr>
 </table>
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## Tech stack
 
@@ -50,12 +54,14 @@ An internship or junior role where I can learn fast and ship things that matter.
 <td width="25%" align="center"><b>Tools</b></td>
 </tr>
 <tr>
-<td align="center"><img src="https://skillicons.dev/icons?i=ts,react,nextjs,angular,tailwind,html&perline=3" alt="Frontend" /></td>
-<td align="center"><img src="https://skillicons.dev/icons?i=nodejs,supabase,postgres,mongodb&perline=2" alt="Backend and data" /></td>
-<td align="center"><img src="https://skillicons.dev/icons?i=js,python,c,java&perline=2" alt="Languages and AI" /></td>
-<td align="center"><img src="https://skillicons.dev/icons?i=git,github,vercel,vscode&perline=2" alt="Tools" /></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=ts,react,nextjs,angular,tailwind,html&perline=3&theme=dark" alt="Frontend" /></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=nodejs,supabase,postgres,mongodb&perline=2&theme=dark" alt="Backend and data" /></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=js,python,c,java&perline=2&theme=dark" alt="Languages and AI" /></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=git,github,vercel,vscode&perline=2&theme=dark" alt="Tools" /></td>
 </tr>
 </table>
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## Featured projects
 
@@ -66,9 +72,9 @@ An internship or junior role where I can learn fast and ship things that matter.
 #### 📦 [Stock Builder](https://github.com/PedroRocha111/app-stock)
 Mobile-first PWA to track resale stock and real profit, with finances dashboard, catalogue, purchase simulator and Excel export.
 
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-0b1f14?style=flat-square&logo=nextdotjs&logoColor=4ade80) ![TypeScript](https://img.shields.io/badge/TypeScript-0b1f14?style=flat-square&logo=typescript&logoColor=4ade80) ![Supabase](https://img.shields.io/badge/Supabase-0b1f14?style=flat-square&logo=supabase&logoColor=4ade80)
 
-[Live demo →](https://app-stock-tau.vercel.app)
+<a href="https://app-stock-tau.vercel.app"><img src="https://img.shields.io/badge/Live_demo-22c55e?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a>
 
 </td>
 <td width="50%" valign="top">
@@ -76,7 +82,7 @@ Mobile-first PWA to track resale stock and real profit, with finances dashboard,
 #### 🛞 [Wheel Components Inspector](https://github.com/JosePedroBarbosa/wheel-components-inspector)
 Computer vision system that detects wheels, rims and wheel bolts, with CLI inference and an interactive app.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![YOLOv8](https://img.shields.io/badge/YOLOv8-111?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Python](https://img.shields.io/badge/Python-0b1f14?style=flat-square&logo=python&logoColor=4ade80) ![YOLOv8](https://img.shields.io/badge/YOLOv8-0b1f14?style=flat-square&logo=ultralytics&logoColor=4ade80) ![Streamlit](https://img.shields.io/badge/Streamlit-0b1f14?style=flat-square&logo=streamlit&logoColor=4ade80)
 
 </td>
 </tr>
@@ -86,7 +92,7 @@ Computer vision system that detects wheels, rims and wheel bolts, with CLI infer
 #### 🍽️ [FlavorFlow](https://github.com/JosePedroBarbosa/restaurant-orders-management-system)
 Full-stack restaurant orders platform with roles for restaurants, customers and admins.
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-0b1f14?style=flat-square&logo=nodedotjs&logoColor=4ade80) ![Angular](https://img.shields.io/badge/Angular-0b1f14?style=flat-square&logo=angular&logoColor=4ade80) ![MongoDB](https://img.shields.io/badge/MongoDB-0b1f14?style=flat-square&logo=mongodb&logoColor=4ade80)
 
 </td>
 <td width="50%" valign="top">
@@ -94,7 +100,7 @@ Full-stack restaurant orders platform with roles for restaurants, customers and 
 #### 🏢 [Enterprise Management Software](https://github.com/JosePedroBarbosa/EnterpriseManagementSoftware)
 Academic enterprise management system written in C.
 
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C](https://img.shields.io/badge/C-0b1f14?style=flat-square&logo=c&logoColor=4ade80)
 
 </td>
 </tr>
@@ -102,11 +108,13 @@ Academic enterprise management system written in C.
 
 <sub>Team projects from ESTG are hosted on a teammate's account.</sub>
 
+<img src="assets/divider.svg" width="100%" alt="" />
+
 ## GitHub stats
 
 <table width="100%">
 <tr>
-<td width="50%" align="center"><img src="https://github-readme-stats.vercel.app/api?username=PedroRocha111&show_icons=true&hide_rank=true&hide_title=true&hide=stars,issues&show=prs_merged&theme=transparent&icon_color=3b82f6&text_color=7d8590&hide_border=true&card_width=380&line_height=28" width="100%" alt="GitHub stats" /></td>
-<td width="50%" align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PedroRocha111&layout=compact&langs_count=6&hide_title=true&theme=transparent&text_color=7d8590&hide_border=true&card_width=380" width="100%" alt="Top languages" /></td>
+<td width="50%" align="center"><img src="https://github-readme-stats.vercel.app/api?username=PedroRocha111&show_icons=true&hide_rank=true&hide_title=true&hide=stars,issues&show=prs_merged&bg_color=0b1f14&text_color=d1fae5&icon_color=4ade80&hide_border=true&border_radius=10&card_width=380&line_height=28" width="100%" alt="GitHub stats" /></td>
+<td width="50%" align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PedroRocha111&layout=compact&langs_count=6&hide_title=true&bg_color=0b1f14&text_color=d1fae5&hide_border=true&border_radius=10&card_width=380" width="100%" alt="Top languages" /></td>
 </tr>
 </table>
