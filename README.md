@@ -3,7 +3,7 @@
 <div align="center">
 
 <a href="mailto:rochapa005@gmail.com"><img src="https://img.shields.io/badge/Email-0b1f14?style=for-the-badge&logo=gmail&logoColor=4ade80" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/pedro-rocha005"><img src="https://img.shields.io/badge/LinkedIn-0b1f14?style=for-the-badge&logo=linkedin&logoColor=4ade80" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/pedro-rocha005"><img src="https://img.shields.io/badge/LinkedIn-0b1f14?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzRhZGU4MCIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4=" alt="LinkedIn" /></a>
 <a href="https://www.instagram.com/_pedrorocha_5"><img src="https://img.shields.io/badge/Instagram-0b1f14?style=for-the-badge&logo=instagram&logoColor=4ade80" alt="Instagram" /></a>
 
 </div>
