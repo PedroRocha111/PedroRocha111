@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0b1120,55:1e3a8a,100:0ea5e9&height=230&section=header&text=Pedro%20Rocha&fontSize=62&fontColor=ffffff&fontAlign=32&fontAlignY=38&desc=Software%20Engineering%20Student%20%C2%B7%20Full-Stack%20Developer&descSize=18&descAlign=32&descAlignY=58&rotate=-6" width="100%" alt="Pedro Rocha" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1120,45:1e3a8a,100:0ea5e9&height=200&section=header&text=Pedro%20Rocha&fontSize=60&fontColor=ffffff&fontAlignY=42&desc=Software%20Engineering%20Student%20%C2%B7%20Full-Stack%20Developer&descSize=18&descAlignY=66&descColor=dbeafe" width="100%" alt="Pedro Rocha" />
 
 <div align="center">
 
@@ -106,7 +106,7 @@ Academic enterprise management system written in C.
 
 <table width="100%">
 <tr>
-<td width="50%" align="center"><img src="https://github-readme-stats.vercel.app/api?username=PedroRocha111&show_icons=true&hide_rank=true&hide_title=true&hide=stars,issues&show=prs_merged&theme=transparent&title_color=2563eb&icon_color=2563eb&hide_border=true&card_width=380" width="100%" alt="GitHub stats" /></td>
-<td width="50%" align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PedroRocha111&layout=compact&langs_count=6&hide_title=true&theme=transparent&hide_border=true&card_width=380" width="100%" alt="Top languages" /></td>
+<td width="50%" align="center"><img src="https://github-readme-stats.vercel.app/api?username=PedroRocha111&show_icons=true&hide_rank=true&hide_title=true&hide=stars,issues&show=prs_merged&theme=transparent&icon_color=3b82f6&text_color=7d8590&hide_border=true&card_width=380&line_height=28" width="100%" alt="GitHub stats" /></td>
+<td width="50%" align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PedroRocha111&layout=compact&langs_count=6&hide_title=true&theme=transparent&text_color=7d8590&hide_border=true&card_width=380" width="100%" alt="Top languages" /></td>
 </tr>
 </table>
