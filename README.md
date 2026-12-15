@@ -1,61 +1,65 @@
-<!-- Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=200&section=header&text=Pedro%20Rocha&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineering%20student%20%C2%B7%20Porto&descAlignY=58&descSize=18" width="100%" alt="Pedro Rocha" />
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0b1120,55:1e3a8a,100:0ea5e9&height=230&section=header&text=Pedro%20Rocha&fontSize=62&fontColor=ffffff&fontAlign=32&fontAlignY=38&desc=Software%20Engineering%20Student%20%C2%B7%20Full-Stack%20Developer&descSize=18&descAlign=32&descAlignY=58&rotate=-6" width="100%" alt="Pedro Rocha" />
 
 <div align="center">
 
-<a href="https://github.com/PedroRocha111">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=2563EB&center=true&vCenter=true&width=600&lines=Full-stack+developer+in+the+making+%F0%9F%9A%80;Next.js+%C2%B7+TypeScript+%C2%B7+Supabase;Curious+about+AI+and+computer+vision+%F0%9F%A4%96;Building+Stock+Builder+right+now+%F0%9F%93%A6" alt="Typing animation" />
-</a>
-
-<p>
-  <a href="https://www.linkedin.com/in/O-TEU-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:O-TEU-EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=PedroRocha111&style=for-the-badge&color=2563eb&label=Profile+views" alt="Profile views" />
-</p>
+<a href="mailto:O-TEU-EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/O-TEU-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/O-TEU-INSTAGRAM"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
 </div>
 
----
+## About me
 
-<table>
+I'm a Software Engineering student at **ESTG – Politécnico do Porto**, based in Porto, Portugal. I enjoy turning real problems into products people actually use, from the database all the way to the interface.
+
+Right now I'm building **[Stock Builder](https://github.com/PedroRocha111/app-stock)**, a mobile-first web app that helps resellers track their stock, sales and real profit. At university I've worked in teams on full-stack platforms, low-level systems in C and a computer vision model for industrial inspection.
+
+<table width="100%">
 <tr>
-<td width="55%" valign="top">
+<td width="33%" valign="top">
 
-### 👨‍💻 About me
+**What I do**
 
-- 🎓 Informatics Engineering at **ESTG · Politécnico do Porto**
-- 🔭 Building **[Stock Builder](https://github.com/PedroRocha111/app-stock)**, a PWA to manage resale stock and profit
-- 🤖 Interested in **AI** and **computer vision**
-- 🌱 Learning more about cloud, testing and clean architecture
-- 💼 Open to **internships** and junior roles
-- 🌍 Portuguese (native) · English
+Full-stack web apps with Next.js, React and TypeScript, backed by Postgres and Supabase.
 
 </td>
-<td width="45%" valign="top">
+<td width="33%" valign="top">
 
-### 🧰 Tech stack
+**What I'm exploring**
 
-**Frontend**<br/>
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,angular,tailwind,html,css" alt="Frontend" />
+Artificial intelligence and computer vision, from training models to shipping them in real apps.
 
-**Backend & data**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,supabase,postgres,mongodb" alt="Backend" />
+</td>
+<td width="34%" valign="top">
 
-**AI & languages**<br/>
-<img src="https://skillicons.dev/icons?i=python,c,java" alt="AI and languages" />
+**What I'm looking for**
 
-**Tools**<br/>
-<img src="https://skillicons.dev/icons?i=git,github,vercel,vscode" alt="Tools" />
+An internship or junior role where I can learn fast and ship things that matter.
 
 </td>
 </tr>
 </table>
 
----
+## Tech stack
 
-### ⭐ Featured projects
+<table width="100%">
+<tr>
+<td width="25%" align="center"><b>Frontend</b></td>
+<td width="25%" align="center"><b>Backend & data</b></td>
+<td width="25%" align="center"><b>Languages & AI</b></td>
+<td width="25%" align="center"><b>Tools</b></td>
+</tr>
+<tr>
+<td align="center"><img src="https://skillicons.dev/icons?i=ts,react,nextjs,angular,tailwind,html&perline=3" alt="Frontend" /></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=nodejs,supabase,postgres,mongodb&perline=2" alt="Backend and data" /></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=js,python,c,java&perline=2" alt="Languages and AI" /></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=git,github,vercel,vscode&perline=2" alt="Tools" /></td>
+</tr>
+</table>
 
-<table>
+## Featured projects
+
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
@@ -64,7 +68,7 @@ Mobile-first PWA to track resale stock and real profit, with finances dashboard,
 
 ![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 
-[🔗 Live demo](https://app-stock-tau.vercel.app)
+[Live demo →](https://app-stock-tau.vercel.app)
 
 </td>
 <td width="50%" valign="top">
@@ -98,22 +102,11 @@ Academic enterprise management system written in C.
 
 <sub>Team projects from ESTG are hosted on a teammate's account.</sub>
 
----
+## GitHub stats
 
-### 📊 GitHub stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PedroRocha111&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PedroRocha111&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
-  <br/>
-  <img src="https://streak-stats.demolab.com/?user=PedroRocha111&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</div>
-
-### 🐍 Contributions
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PedroRocha111/PedroRocha111/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/PedroRocha111/PedroRocha111/output/github-snake.svg" width="100%" alt="Snake eating my contributions" />
-</picture>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=110&section=footer" width="100%" alt="" />
+<table width="100%">
+<tr>
+<td width="50%" align="center"><img src="https://github-readme-stats.vercel.app/api?username=PedroRocha111&show_icons=true&hide_rank=true&hide_title=true&hide=stars,issues&show=prs_merged&theme=transparent&title_color=2563eb&icon_color=2563eb&hide_border=true&card_width=380" width="100%" alt="GitHub stats" /></td>
+<td width="50%" align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PedroRocha111&layout=compact&langs_count=6&hide_title=true&theme=transparent&hide_border=true&card_width=380" width="100%" alt="Top languages" /></td>
+</tr>
+</table>
