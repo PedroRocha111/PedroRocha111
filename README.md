@@ -2,9 +2,9 @@
 
 <div align="center">
 
-<a href="mailto:rochapa005@gmail.com"><img src="https://img.shields.io/badge/Email-rochapa005-4ade80?style=for-the-badge&labelColor=0b1f14&color=14532d&logo=gmail&logoColor=4ade80" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/pedro-rocha005"><img src="https://img.shields.io/badge/LinkedIn-pedro--rocha005-4ade80?style=for-the-badge&labelColor=0b1f14&color=14532d&logo=linkedin&logoColor=4ade80" alt="LinkedIn" /></a>
-<a href="https://www.instagram.com/_pedrorocha_5"><img src="https://img.shields.io/badge/Instagram-__pedrorocha__5-4ade80?style=for-the-badge&labelColor=0b1f14&color=14532d&logo=instagram&logoColor=4ade80" alt="Instagram" /></a>
+<a href="mailto:rochapa005@gmail.com"><img src="https://img.shields.io/badge/Email-0b1f14?style=for-the-badge&logo=gmail&logoColor=4ade80" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/pedro-rocha005"><img src="https://img.shields.io/badge/LinkedIn-0b1f14?style=for-the-badge&logo=linkedin&logoColor=4ade80" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/_pedrorocha_5"><img src="https://img.shields.io/badge/Instagram-0b1f14?style=for-the-badge&logo=instagram&logoColor=4ade80" alt="Instagram" /></a>
 
 </div>
 
