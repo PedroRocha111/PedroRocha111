@@ -79,14 +79,22 @@ Mobile-first PWA to track resale stock and real profit, with finances dashboard,
 </td>
 <td width="50%" valign="top">
 
+#### 🐦 [BirdSpotter](https://github.com/PedroRocha111/birdspotter)
+Android app to log, share and discover bird sightings, with a live map, species data from GBIF and birding groups.
+
+![Kotlin](https://img.shields.io/badge/Kotlin-0b1f14?style=flat-square&logo=kotlin&logoColor=4ade80) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-0b1f14?style=flat-square&logo=jetpackcompose&logoColor=4ade80) ![Firebase](https://img.shields.io/badge/Firebase-0b1f14?style=flat-square&logo=firebase&logoColor=4ade80)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 #### 🛞 [Wheel Components Inspector](https://github.com/JosePedroBarbosa/wheel-components-inspector)
 Computer vision system that detects wheels, rims and wheel bolts, with CLI inference and an interactive app.
 
 ![Python](https://img.shields.io/badge/Python-0b1f14?style=flat-square&logo=python&logoColor=4ade80) ![YOLOv8](https://img.shields.io/badge/YOLOv8-0b1f14?style=flat-square&logo=ultralytics&logoColor=4ade80) ![Streamlit](https://img.shields.io/badge/Streamlit-0b1f14?style=flat-square&logo=streamlit&logoColor=4ade80)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 #### 🍽️ [FlavorFlow](https://github.com/JosePedroBarbosa/restaurant-orders-management-system)
@@ -95,7 +103,9 @@ Full-stack restaurant orders platform with roles for restaurants, customers and 
 ![Node.js](https://img.shields.io/badge/Node.js-0b1f14?style=flat-square&logo=nodedotjs&logoColor=4ade80) ![Angular](https://img.shields.io/badge/Angular-0b1f14?style=flat-square&logo=angular&logoColor=4ade80) ![MongoDB](https://img.shields.io/badge/MongoDB-0b1f14?style=flat-square&logo=mongodb&logoColor=4ade80)
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
 #### 🏢 [Enterprise Management Software](https://github.com/JosePedroBarbosa/EnterpriseManagementSoftware)
 Academic enterprise management system written in C.
