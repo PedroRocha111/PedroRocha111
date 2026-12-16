@@ -80,7 +80,7 @@ Mobile-first PWA to track resale stock and real profit, with finances dashboard,
 <td width="50%" valign="top">
 
 #### 🐦 [BirdSpotter](https://github.com/PedroRocha111/birdspotter)
-Android app to log, share and discover bird sightings, with a live map, species data from GBIF and birding groups.
+Offline-first Android app to log and share bird sightings, with real-time sync, a live map, NFC check-ins and species data from GBIF.
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-0b1f14?style=flat-square&logo=kotlin&logoColor=4ade80) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-0b1f14?style=flat-square&logo=jetpackcompose&logoColor=4ade80) ![Firebase](https://img.shields.io/badge/Firebase-0b1f14?style=flat-square&logo=firebase&logoColor=4ade80)
 
